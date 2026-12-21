@@ -1,0 +1,354 @@
+{
+  "name": "Dentessa Dental Klinik",
+  "short": "Dentessa",
+  "domain": "https://dentessaclinic.com",
+  "phoneDisplay": "0539 113 00 01",
+  "phoneTel": "+905391130001",
+  "wa": "905391130001",
+  "address": {
+    "street": "Semih Sancar Caddesi, West One Apartmanı No:6",
+    "city": "Girne",
+    "region": "Kuzey Kıbrıs",
+    "country": "CY"
+  },
+  "geo": {
+    "lat": 35.3297189,
+    "lng": 33.3294812
+  },
+  "maps": "https://maps.app.goo.gl/P5pLYxkHL2Xs9mdq6",
+  "mapEmbed": "https://www.google.com/maps?q=35.3297189,33.3294812&z=17&output=embed",
+  "instagram": "https://www.instagram.com/dentessaclinic/",
+  "facebook": "https://www.facebook.com/942462428955947",
+  "rating": {
+    "value": "5,0",
+    "count": 42
+  },
+  "hours": [
+    [
+      "Pazartesi - Cuma",
+      "09:00 - 18:00"
+    ],
+    [
+      "Cumartesi",
+      "09:00 - 14:00"
+    ],
+    [
+      "Pazar",
+      "Kapalı"
+    ]
+  ],
+  "doctors": [
+    {
+      "slug": "eren-asut",
+      "name": "Dt. Eren Aşut",
+      "role": "Diş Hekimi",
+      "photo": "dr-eren-asut",
+      "areas": [
+        "Genel diş hekimliği",
+        "Estetik diş hekimliği",
+        "Tedavi planlaması"
+      ],
+      "bio": [
+        "Dt. Eren Aşut, Dentessa Dental Klinik'te hasta kabul ediyor. Muayeneden tedavi sonrası kontrollere kadar hastalarının sürecini birebir takip ediyor.",
+        "Her tedaviye ayrıntılı bir muayene ve hastayla açık bir görüşmeyle başlamayı önemsiyor."
+      ]
+    },
+    {
+      "slug": "zennup-ertem-akyuz",
+      "name": "Dt. Zennup Ertem Akyüz",
+      "role": "Diş Hekimi",
+      "photo": "dr-zennup-ertem-akyuz",
+      "areas": [
+        "Genel diş hekimliği",
+        "Koruyucu diş hekimliği",
+        "Tedavi planlaması"
+      ],
+      "bio": [
+        "Dt. Zennup Ertem Akyüz, Dentessa Dental Klinik'te Klinik 2'de hasta kabul ediyor.",
+        "Hastalarına tedavi seçeneklerini anlaşılır biçimde anlatmayı ve süreci birlikte planlamayı önemsiyor."
+      ]
+    },
+    {
+      "slug": "mustafa-uzun",
+      "name": "Uzm. Dt. Mustafa Uzun",
+      "role": "Ortodonti Uzmanı",
+      "photo": "dr-mustafa-uzun",
+      "areas": [
+        "Ortodonti",
+        "Şeffaf plak tedavisi",
+        "Diş teli tedavisi"
+      ],
+      "bio": [
+        "Uzm. Dt. Mustafa Uzun, Dentessa Dental Klinik'te ortodonti uzmanı olarak hasta kabul ediyor.",
+        "Çapraşık dişler ve kapanış bozuklukları için tel ya da şeffaf plakla yürütülen ortodontik tedavileri planlıyor ve takip ediyor."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Randevuyu nasıl alırım?",
+      "0539 113 00 01 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz. Sitedeki formu doldurduğunuzda mesajınız WhatsApp'ta hazır olarak açılır."
+    ],
+    [
+      "İlk muayenede ne yapılır?",
+      "Ağız içi muayene yapılır, gerekirse röntgen çekilir. Hekiminiz bulguları ve tedavi seçeneklerini sizinle konuşur, ardından size özel bir tedavi planı hazırlanır."
+    ],
+    [
+      "Tedavi ücretlerini öğrenebilir miyim?",
+      "Tedavi ücreti, muayene sonrasında hazırlanan tedavi planıyla birlikte size ayrıntılı olarak bildirilir. Muayene olmadan doğru bir plan çıkarılamaz."
+    ],
+    [
+      "Tedavim kaç seans sürer?",
+      "Seans sayısı tedavinin türüne ve ağız içi duruma göre değişir. Muayene sonrasında hekiminiz yaklaşık süreyi ve randevu planını sizinle paylaşır."
+    ],
+    [
+      "Yurt dışından gelerek tedavi olabilir miyim?",
+      "Evet. Tedavinin bir kısmı kısa sürede tamamlanabilirken implant gibi tedavilerde iyileşme süresi gerekir. Seyahatinizi planlamadan önce bize yazarsanız süreci birlikte planlarız."
+    ],
+    [
+      "Tedavi sonrası kontrole gelmem gerekir mi?",
+      "Çoğu tedavide kontrol randevusu önerilir. Kontroller, tedavinin sağlıklı ilerlediğini görmek ve gerekiyorsa küçük ayarlamalar yapmak içindir."
+    ],
+    [
+      "Kliniğe nasıl ulaşırım?",
+      "Kliniğimiz Girne'de, Semih Sancar Caddesi, West One Apartmanı No:6 adresindedir. İletişim sayfamızdan yol tarifi alabilirsiniz."
+    ]
+  ],
+  "ig": [
+    {
+      "sc": "DVGlHChjCpc",
+      "title": "Her gün aynı özen, aynı dikkat",
+      "date": "2026-02-23",
+      "featured": true
+    },
+    {
+      "sc": "DWjaWG-jPYy",
+      "title": "Hollywood smile nedir?",
+      "date": "2026-03-31"
+    },
+    {
+      "sc": "DWCKJHIDAyl",
+      "title": "All-on-four nedir?",
+      "date": "2026-03-18"
+    },
+    {
+      "sc": "DVq3xmwDC77",
+      "title": "Lamine veneer nedir?",
+      "date": "2026-03-09"
+    },
+    {
+      "sc": "DUd4Re0DK8a",
+      "title": "Ortodonti uzmanımız hasta kabulüne başladı",
+      "date": "2026-02-07"
+    }
+  ],
+  "gallery": [
+    [
+      "klinik-tedavi-odasi",
+      "DUDO4YojLM2",
+      "Tedavi odası"
+    ],
+    [
+      "klinik-koridor",
+      "DV1BR3DjFmt",
+      "Klinik koridoru"
+    ],
+    [
+      "klinik-calisma",
+      "DVGlHChjCpc",
+      "Tedavi sırasında"
+    ],
+    [
+      "klinik-2",
+      "DVOWnvFjCDZ",
+      "Klinik 2"
+    ],
+    [
+      "klinik-muayene",
+      "DVjCqmjDAZY",
+      "Muayene"
+    ],
+    [
+      "klinik-ozen",
+      "DTzwIF5DFrb",
+      "Hekimimiz çalışırken"
+    ],
+    [
+      "klinik-giris",
+      "DUoEOE0jJQ7",
+      "Klinik girişi"
+    ],
+    [
+      "klinik-hasta",
+      "DU3T_rrDMvf",
+      "Hasta ile görüşme"
+    ]
+  ],
+  "igAll": [
+    {
+      "sc": "DWjaWG-jPYy",
+      "title": "Hollywood Smile Nedir?",
+      "date": "2026-03-31"
+    },
+    {
+      "sc": "DWg2kmUjAoE",
+      "title": "Diş problemlerini doğru çözümler",
+      "date": "2026-03-30"
+    },
+    {
+      "sc": "DWCKJHIDAyl",
+      "title": "All-on-four Nedir?",
+      "date": "2026-03-18"
+    },
+    {
+      "sc": "DV9AXFojGw1",
+      "title": "Ok mu? Nok mu?",
+      "date": "2026-03-16"
+    },
+    {
+      "sc": "DV1BR3DjFmt",
+      "title": "Haftanın son gününden",
+      "date": "2026-03-13"
+    },
+    {
+      "sc": "DVwAeI6DBIa",
+      "title": "Diş beyazlatma herkese uygun mu?",
+      "date": "2026-03-11"
+    },
+    {
+      "sc": "DVq3xmwDC77",
+      "title": "Lamine veneer nedir?",
+      "date": "2026-03-09"
+    },
+    {
+      "sc": "DVjCqmjDAZY",
+      "title": "Hafta içinin son gününden merhabalar",
+      "date": "2026-03-06"
+    },
+    {
+      "sc": "DVdtFr6DANR",
+      "title": "Ortodontik tedavi yalnızca estetik değil, aynı zamanda fonksiyonel bir iyileşmedir",
+      "date": "2026-03-04"
+    },
+    {
+      "sc": "DVYzm6yDOax",
+      "title": "Zirkonyum kaplama nedir?",
+      "date": "2026-03-02"
+    },
+    {
+      "sc": "DVOWnvFjCDZ",
+      "title": "Work day",
+      "date": "2026-02-26"
+    },
+    {
+      "sc": "DVL6VMcDE5S",
+      "title": "İmplant hakkında az bilinen gerçekler.",
+      "date": "2026-02-25"
+    },
+    {
+      "sc": "DVJXAgWDBCb",
+      "title": "Diş sıkma yani Bruksizm",
+      "date": "2026-02-24"
+    },
+    {
+      "sc": "DVGlHChjCpc",
+      "title": "Her gün aynı özen, aynı dikkat, aynı sorumluluk.",
+      "date": "2026-02-23"
+    },
+    {
+      "sc": "DU_EMv4jAqY",
+      "title": "Diş beyazlatma uygulamaları, uygun değerlendirme sonrası planlanır",
+      "date": "2026-02-20"
+    },
+    {
+      "sc": "DU6Gb2TDC-p",
+      "title": "Diş hassasiyeti neden olur?",
+      "date": "2026-02-18"
+    },
+    {
+      "sc": "DU3T_rrDMvf",
+      "title": "Diş tedavisi korkulacak bir süreç değil, doğru iletişimle güvene dönüşen bir yolculuktur",
+      "date": "2026-02-17"
+    },
+    {
+      "sc": "DU0wiQpDIOu",
+      "title": "Diş etindeki kanamalar normal midir?",
+      "date": "2026-02-16"
+    },
+    {
+      "sc": "DUtB51CjJjN",
+      "title": "Diş eksikliğinde iki etkili çözüm",
+      "date": "2026-02-13"
+    },
+    {
+      "sc": "DUoEOE0jJQ7",
+      "title": "Gülüş estetiği yalnızca güzel görünmek değildir",
+      "date": "2026-02-11"
+    },
+    {
+      "sc": "DUlQaY-jmbr",
+      "title": "Diş yüzeyindeki aşınmalar neden önemlidir?",
+      "date": "2026-02-10"
+    },
+    {
+      "sc": "DUiuogqDG2y",
+      "title": "Sorun renk değil, renk algısıdır",
+      "date": "2026-02-09"
+    },
+    {
+      "sc": "DUd4Re0DK8a",
+      "title": "Ortodonti Uzmanı: Mustafa UZUN",
+      "date": "2026-02-07"
+    },
+    {
+      "sc": "DUTSI8VDAxs",
+      "title": "Kanal tedavisi nedir?",
+      "date": "2026-02-03"
+    },
+    {
+      "sc": "DUQy1awjJrL",
+      "title": "İşlem anından",
+      "date": "2026-02-02"
+    },
+    {
+      "sc": "DUDO4YojLM2",
+      "title": "Hafta ortasından merhaba",
+      "date": "2026-01-28"
+    },
+    {
+      "sc": "DUBWedkDJeu",
+      "title": "Diş taşı temizliği neden önemlidir?",
+      "date": "2026-01-27"
+    },
+    {
+      "sc": "DT-yv2XjPhy",
+      "title": "Klinikten kareler",
+      "date": "2026-01-26"
+    },
+    {
+      "sc": "DTzwIF5DFrb",
+      "title": "Gülüşlerin arkasındaki emek",
+      "date": "2026-01-22"
+    },
+    {
+      "sc": "DTx5C63DD52",
+      "title": "Diş çürüğü sessiz başlar. Erken fark edildiğinde ise kolayca kontrol altına alınabilir",
+      "date": "2026-01-21"
+    },
+    {
+      "sc": "DTvSRSwDFnW",
+      "title": "Hasta kabul sürecimiz başlamıştır",
+      "date": "2026-01-20"
+    },
+    {
+      "sc": "DTusMZ6DB55",
+      "title": "Hasta kabul sürecimiz başlamıştır",
+      "date": "2026-01-20"
+    },
+    {
+      "sc": "DTvR-P1jAOX",
+      "title": "Gülüşünüz bizim önceliğimiz",
+      "date": "2026-01-20"
+    }
+  ]
+}

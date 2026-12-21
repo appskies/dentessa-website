@@ -1,0 +1,101 @@
+{
+  "slug": "dolgu-cesitleri",
+  "title": "Diş dolgusu çeşitleri ve dolgu sonrası bakım",
+  "seoTitle": "Diş dolgusu çeşitleri ve bakım",
+  "description": "Diş dolgusu çeşitleri, hangi dolgunun hangi durumda kullanıldığı, işlemin nasıl yapıldığı ve dolgu sonrası bakım hakkında sade bir hasta rehberi.",
+  "category": "genel",
+  "treatment": "dolgu-tedavisi",
+  "cover": "t-dolgu-tedavisi",
+  "date": "2026-11-30",
+  "summary": "Dolgu, çürüyen ya da kırılan dişin kaybolan kısmını yeniden yapan bir tedavidir. Kullanılan malzeme, çürüğün büyüklüğüne ve dişin konumuna göre seçilir.",
+  "keyPoints": [
+    "Dolgu, çürük temizlendikten sonra dişin şeklini ve işlevini geri kazandırır.",
+    "Kompozit, cam iyonomer, amalgam ve seramik gibi farklı malzemeler kullanılabilir.",
+    "Çürük çok büyükse dolgu yerine kaplama gibi başka çözümler gerekebilir.",
+    "Dolgu sonrası bakım ve düzenli kontrol, dolgunun uzun süre sağlam kalmasına yardımcı olur."
+  ],
+  "sections": [
+    {
+      "h2": "Dolgu neden yapılır?",
+      "paragraphs": [
+        "Diş çürüğü, ağızdaki bakterilerin ürettiği asitlerin mineyi eritmesiyle başlar. Erken dönemde ağrı yapmayabilir. Çürük ilerledikçe dişte boşluk oluşur, soğuk ve tatlıya hassasiyet başlar ve zamanla sinire ulaşabilir.",
+        "Dolgu tedavisinde çürük doku temizlenir ve oluşan boşluk uygun bir malzemeyle doldurulur. Amaç, dişi kaybetmeden çiğneme işlevini ve şeklini yeniden sağlamaktır. Erken yapılan dolgu, daha büyük ve karmaşık tedavileri önleyebilir. Çürüğün oluşumu için [[/blog/dis-curugu-neden-olur/|diş çürüğü neden olur]] yazımıza bakabilirsiniz.",
+        "Dolgu yaptırmak için dişte ağrı olmasını beklemek gerekmez. Ağrı çoğu zaman çürük sinire yaklaştığında başlar ve bu noktada tedavi daha kapsamlı olabilir.",
+        "Çürüğün dişte ilerleme hızı kişiye göre değişir. Beslenme düzeni, tükürük miktarı, fırçalama alışkanlığı ve florür kullanımı bu hızı etkiler. Gözle görülmeyen çürükler, özellikle dişlerin arasında, ancak röntgenle ortaya çıkarılabilir; düzenli kontrollerin önemi buradan gelir.",
+        "Dolgu ihtiyacını azaltmanın yolu önlemektir: şekerli yiyecek ve içeceklerin sıklığını azaltmak, günde iki kez florürlü macunla fırçalamak ve düzenli kontrole gitmek çürük riskini düşürür."
+      ]
+    },
+    {
+      "h2": "Kompozit dolgu",
+      "paragraphs": [
+        "Kompozit, diş rengindeki reçine ve cam benzeri dolgu parçacıklarının karışımıdır. Dişe özel bir yapıştırıcı ile bağlanır ve ışıkla sertleştirilir. Rengi diş tonlarına göre seçilebildiği için ön ve arka dişlerde sıkça kullanılır.",
+        "Kompozit dolgu, dişte daha az doku kaybıyla uygulanabilir çünkü dişe yapışarak tutunur. Büyük dolgularda zamanla kenarlarda aşınma ya da renk değişimi olabilir. Uygulama sırasında bölgenin kuru tutulması gerekir, aksi halde bağlanma zayıflayabilir.",
+        "Kompozit dolgu uygulamasında katmanlı teknik kullanılır. Bu teknik, malzemenin büzülmesini azaltır ve dişle uyumu artırır. Dolgunun yüzeyi parlatıldığında lekelenmeye karşı direnci de yükselir. Yine de çay, kahve ve sigara zamanla kompozit yüzeyde renk değişimine yol açabilir."
+      ]
+    },
+    {
+      "h2": "Cam iyonomer ve amalgam dolgu",
+      "paragraphs": [
+        "Cam iyonomer, diş dokusuna kimyasal olarak bağlanan ve florür salan bir malzemedir. Genellikle diş eti sınırındaki çürüklerde, çocuklarda ve yüksek çürük riski olan kişilerde tercih edilir.",
+        "Çiğneme kuvvetine kompozit kadar dayanıklı olmadığından, yoğun basınç taşıyan geniş yüzeylerde sınırlı kullanılır. Bazen geçici dolgu ya da alt tabaka olarak da yer alır.",
+        "Florür salınımı, çevre diş dokusunun çürüğe karşı korunmasına destek olur. Bu özellik, ağız bakımında zorlanan kişilerde ve kök yüzeyi açılmış dişlerde yararlıdır. Bazı hekimler cam iyonomeri kompozitle birlikte, katmanlı biçimde de kullanabilir.",
+        "Amalgam, gümüş rengindeki metal alaşımlardan oluşan, uzun yıllardır kullanılan bir dolgu türüdür. Dayanıklıdır ve nem varlığında da uygulanabilir. Görünümü diş rengine uymadığı için estetik beklentisi olan kişilerde daha az tercih edilir.",
+        "Bazı ülkelerde kullanımı sınırlandırılmıştır ve hekimler artık çoğunlukla diş rengi dolguları önermektedir. Mevcut amalgam dolgunuz varsa, sağlam ve sorunsuz olduğu sürece çıkarmak her zaman gerekli değildir. Bu kararı muayene sonrasında hekim verir.",
+        "Amalgam dolgunun yenilenmesi gerektiğinde yeni dolguda kullanılacak malzeme, dişte kalan sağlam doku miktarına göre seçilir. Eski dolguyu gereksiz yere sökmek dişin zayıflamasına yol açabileceğinden, karar acele edilmeden verilir."
+      ]
+    },
+    {
+      "h2": "Seramik ve laboratuvar yapımı dolgular",
+      "paragraphs": [
+        "Çürük ya da kırık büyük olduğunda, doğrudan ağızda yapılan dolgu yeterli olmayabilir. Bu durumda inley ya da onley adı verilen, laboratuvarda ya da dijital sistemle hazırlanan seramik ya da kompozit parçalar kullanılır.",
+        "Bu yöntem birkaç seans gerektirir ve dişin biçimini daha ayrıntılı geri kazandırır. Dişin büyük bölümü kayboluyorsa, dolgu yerine [[/tedaviler/zirkonyum-kaplama/|kaplama]] gibi bir çözüm de değerlendirilir.",
+        "Seramik inley ve onley dolgular, diş yapısına renk uyumu ve yüzey dayanıklılığı bakımından avantaj sağlar. Ancak hazırlanması daha fazla zaman gerektirir ve ara dönemde geçici dolgu kullanılır. Kararın ön koşulu dişin geriye kalan sağlam duvarlarıdır."
+      ]
+    },
+    {
+      "h2": "Dolgu nasıl yapılır?",
+      "paragraphs": [
+        "İşlem muayene ve gerekiyorsa röntgenle başlar. Diş çevresi lokal anesteziyle uyuşturulur, çürük doku özel aletlerle temizlenir. Temizlik tamamlandığında dişin sinire yakınlığı değerlendirilir.",
+        "Ardından diş izole edilir, yapıştırıcı sürülür ve dolgu malzemesi katmanlar halinde yerleştirilir. Her katman ışıkla sertleştirilir. Son olarak dolgunun yüksekliği ısırma kâğıdıyla kontrol edilir ve yüzey parlatılır. İşlem çoğunlukla tek seansta tamamlanır.",
+        "Derin çürüklerde sinire çok yaklaşıldığında, koruyucu bir alt tabaka uygulanabilir. Sinir etkilenmişse dolgu yerine kanal tedavisi gerekebilir. Bu durum işlem başlamadan önce ya da sırasında hekim tarafından size açıklanmalıdır.",
+        "Işıkla sertleştirme her katman için kısa sürer. Hekim son aşamada dişlerin birbirine temasını kontrol eder, çünkü dolgunun yüksekliği çiğneme rahatlığını doğrudan etkiler. Bu kontrol uyuşukluk varken yapıldığından, uyuşukluk geçince küçük farklar hissedilebilir."
+      ]
+    },
+    {
+      "h2": "Dolgu sonrası neler hissedebilirsiniz ve nasıl bakım yapılır?",
+      "paragraphs": [
+        "Uyuşukluk geçtikten sonra dişte hafif hassasiyet olabilir. Soğuk, sıcak ya da çiğneme sırasında bir iki hafta içinde azalan rahatsızlık yaygındır. Bu durum özellikle derin çürüklerde daha belirgin olabilir.",
+        "Isırırken dolgunun yüksek hissedilmesi, bir sorun işaretidir. Yüksek dolgu zamanla çene ağrısına ya da diş hassasiyetine yol açabileceğinden, küçük bir ayar yeterlidir. Böyle bir durumda beklemeden kontrole gelin.",
+        "Hassasiyet iki haftayı aşarsa, kendiliğinden azalmıyorsa ya da kendiliğinden gelen sızıya dönüşüyorsa dişin sinirinin etkilenmiş olması mümkündür. Bu belirtileri not edip kontrol randevusunda hekiminize anlatmanız teşhisi kolaylaştırır.",
+        "Uyuşukluk geçmeden sert ve sıcak yiyecekler yemeyin, çünkü yanağınızı ya da dilinizi ısırabilirsiniz. Dolgu kısa sürede sertleşir ve normal beslenmeye dönülebilir.",
+        "Dolgunun ömrü büyük ölçüde bakıma bağlıdır. Günde iki kez fırçalama, diş ipi kullanımı ve şekerli yiyeceklerin sınırlanması dolgu kenarında yeni çürük oluşmasını önler. Düzenli kontrol, dolgudaki küçük çatlak ya da kenar açıklıklarının erken fark edilmesini sağlar. Hassasiyet için [[/blog/dis-hassasiyeti-neden-olur/|diş hassasiyeti]] yazımıza bakabilirsiniz.",
+        "Dişleri sıkma ya da gıcırdatma alışkanlığı dolgunun kırılmasına yol açabilir. Gece plağı gibi koruyucu önlemler bu durumda düşünülebilir. Dolgulu dişle çok sert yiyecekleri kırmamak, uzun süre dayanması için gerekli bir alışkanlıktır.",
+        "Dolgulu dişin yüzeyinde pürüz hissederseniz dilinizle sürekli yoklamayın, bunu kontrolde hekiminize söyleyin. Yüzey pürüzlüyse plak daha kolay tutunur. Basit bir parlatma işlemi çoğu zaman sorunu çözer.",
+        "Dolgudan sonra dişte kalıcı bir rahatsızlık hissederseniz bunu önemsemelisiniz. Hekiminiz dolgunun ısırma yüksekliğini, kenar uyumunu ve dişin sinir durumunu yeniden değerlendirerek uygun çözümü belirler."
+      ]
+    },
+    {
+      "h2": "Ne zaman diş hekimine başvurmalısınız?",
+      "paragraphs": [
+        "Dişinizde siyah bir nokta, çukur, yiyecek sıkışması ya da soğuğa hassasiyet varsa muayene olun. Mevcut dolgunuz kırıldıysa, düştüyse ya da kenarında takılma hissediyorsanız da beklemeden başvurun.",
+        "Girne'de Dentessa Dental Klinik'te diş hekiminiz çürüğün durumuna göre hangi dolgunun uygun olduğunu açıklar. Daha fazla bilgi için [[/tedaviler/dolgu-tedavisi/|dolgu tedavisi]] sayfamıza bakabilirsiniz.",
+        "Çocuklarda süt dişi çürükleri de dolgu gerektirebilir. Süt dişi geçici gibi görünse de, erken kaybı kalıcı dişlerin yerleşimini etkileyebilir. Bu nedenle çocuklarda da çürük belirtilerini ciddiye almak gerekir."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Dolgu ne kadar süre dayanır?",
+      "a": "Süre malzemeye, çürüğün büyüklüğüne, çiğneme alışkanlıklarına ve ağız bakımına göre değişir. Düzenli kontrol, dolgunun ömrünü uzatmaya yardımcı olur."
+    },
+    {
+      "q": "Dolgu yaptırırken ağrı olur mu?",
+      "a": "Bölge uyuşturulduğu için işlem sırasında acı hissedilmez, hafif basınç hissedebilirsiniz. İşlemden sonra kısa süreli hassasiyet olabilir."
+    },
+    {
+      "q": "Dolgunun altında yeniden çürük oluşabilir mi?",
+      "a": "Evet, dolgunun kenarında plak birikirse yeni çürük oluşabilir. Bu yüzden fırçalama, diş ipi ve kontrol önemlidir."
+    }
+  ],
+  "readMin": 5
+}

@@ -1,1 +1,4 @@
 .DS_Store
+# Codex render sources (full-size PNG); the site uses the webp copies in assets/img/r
+assets/gen/
+.DS_Store

@@ -85,7 +85,7 @@ class PageParser(HTMLParser):
 
 def html_files():
     for dirpath, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if not d.startswith(".") and d not in ("tests", "assets")]
+        dirs[:] = [d for d in dirs if not d.startswith(".") and d not in ("tests", "assets", "content", "tools")]
         for f in files:
             if f.endswith(".html"):
                 yield os.path.join(dirpath, f)
@@ -182,7 +182,8 @@ def main():
             e("App Skies credit missing")
         if CREDIT not in raw:
             e("credit line must read: " + CREDIT)
-        if "iş birliği" in raw:
+        made = re.search(r'<p class="made">(.*?)</p>', raw, re.S)
+        if made and "iş birliği" in made.group(1):
             e("credit must not mention iş birliği")
         visible = " ".join(pp.text).lower()
         for pat in FORBIDDEN:
