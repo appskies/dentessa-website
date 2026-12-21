@@ -1,6 +1,6 @@
 # Dentessa Dental Klinik web sitesi
 
-Girne'deki Dentessa Dental Klinik için hazırlanan, yalnız Türkçe, statik ve SEO uyumlu site. Tasarım ve geliştirme: [App Skies](https://appskies.com/) (Dentessa ile iş birliği).
+Girne'deki Dentessa Dental Klinik için hazırlanan, yalnız Türkçe, statik ve SEO uyumlu site. Web tasarım ve geliştirme: [App Skies](https://appskies.com/).
 
 - Hedef alan adı: `dentessaclinic.com` (canonical, sitemap ve OG adresleri buna göre)
 - Barındırma: GitHub Pages, derleme adımı yok (HTML/CSS/JS)

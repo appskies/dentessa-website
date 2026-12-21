@@ -16,6 +16,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://dentessaclinic.com"
 PHONE_DISPLAY = "0539 113 00 01"
 PHONE_TEL = "tel:+905391130001"
+# Footer credit: App Skies is named as the site's maker, no "iş birliği" wording.
+CREDIT = 'Web tasarım ve geliştirme: <a href="https://appskies.com/" rel="noopener">App Skies</a>'
 # Health-advertising guardrails: words that must never appear in visible copy.
 FORBIDDEN = [r"\ben iyi\b", r"garanti", r"indirim", r"kampanya", r"invisalign", r"\b\d+\s?(tl|₺|€|\$|stg|gbp)\b", r"%\s?\d+", r"önce\s*/\s*sonra"]
 
@@ -178,6 +180,10 @@ def main():
             e("phone (NAP) missing")
         if "appskies.com" not in raw or "App Skies" not in raw:
             e("App Skies credit missing")
+        if CREDIT not in raw:
+            e("credit line must read: " + CREDIT)
+        if "iş birliği" in raw:
+            e("credit must not mention iş birliği")
         visible = " ".join(pp.text).lower()
         for pat in FORBIDDEN:
             if re.search(pat, visible):
