@@ -20,8 +20,7 @@
   "instagram": "https://www.instagram.com/dentessaclinic/",
   "facebook": "https://www.facebook.com/942462428955947",
   "rating": {
-    "value": "5,0",
-    "count": 42
+    "value": "5,0"
   },
   "hours": [
     [
@@ -51,7 +50,60 @@
       "bio": [
         "Dt. Eren Aşut, Dentessa Dental Klinik'te hasta kabul ediyor. Muayeneden tedavi sonrası kontrollere kadar hastalarının sürecini birebir takip ediyor.",
         "Her tedaviye ayrıntılı bir muayene ve hastayla açık bir görüşmeyle başlamayı önemsiyor."
-      ]
+      ],
+      "facts": [
+        [
+          "Klinik",
+          "Dentessa Dental Klinik, Girne"
+        ],
+        [
+          "Hasta kabulü",
+          "Ocak 2026'dan bu yana"
+        ],
+        [
+          "Randevu",
+          "0539 113 00 01"
+        ]
+      ],
+      "about": [
+        "Dt. Eren Aşut, Dentessa Dental Klinik'in açıldığı Ocak 2026'dan bu yana Girne'de hasta kabul ediyor. Genel ve estetik diş hekimliği tedavilerinde muayeneden kontrole kadar süreci kendisi yürütüyor.",
+        "Estetik bir tedaviye başlamadan önce dişlerin ve diş etlerinin sağlığını değerlendirmeyi, gülüş tasarımı ve kaplama gibi kararları hastasının yüz hatları ve beklentileriyle birlikte planlamayı önemsiyor.",
+        "Tedavi seçeneklerini, sürelerini ve her adımda ne yapılacağını hastalarıyla açıkça konuşuyor; kararı birlikte veriyor."
+      ],
+      "process": [
+        [
+          "Tanışma ve şikayet",
+          "Ne istediğinizi ve şikayetinizi dinler, sağlık geçmişinizi sorar."
+        ],
+        [
+          "Muayene ve röntgen",
+          "Ağız içini muayene eder, gerekirse röntgen çeker."
+        ],
+        [
+          "Tedavi planı",
+          "Seçenekleri, süreyi ve randevu sayısını anlatır."
+        ],
+        [
+          "Tedavi ve kontrol",
+          "Planlanan tedaviyi uygular, kontrol randevularıyla süreci takip eder."
+        ]
+      ],
+      "treatments": [
+        "zirkonyum-kaplama",
+        "lamine-veneer",
+        "gulus-tasarimi",
+        "dis-beyazlatma",
+        "dolgu-tedavisi",
+        "kanal-tedavisi"
+      ],
+      "articleCats": [
+        "estetik"
+      ],
+      "ig": {
+        "sc": "DTusMZ6DB55",
+        "date": "2026-01-20",
+        "caption": "Hasta kabul sürecimiz başladı"
+      }
     },
     {
       "slug": "zennup-ertem-akyuz",
@@ -66,7 +118,62 @@
       "bio": [
         "Dt. Zennup Ertem Akyüz, Dentessa Dental Klinik'te Klinik 2'de hasta kabul ediyor.",
         "Hastalarına tedavi seçeneklerini anlaşılır biçimde anlatmayı ve süreci birlikte planlamayı önemsiyor."
-      ]
+      ],
+      "facts": [
+        [
+          "Klinik",
+          "Dentessa Dental Klinik, Girne (Klinik 2)"
+        ],
+        [
+          "Hasta kabulü",
+          "Ocak 2026'dan bu yana"
+        ],
+        [
+          "Randevu",
+          "0539 113 00 01"
+        ]
+      ],
+      "about": [
+        "Dt. Zennup Ertem Akyüz, Dentessa Dental Klinik'te Ocak 2026'dan bu yana Klinik 2'de hasta kabul ediyor. Dolgu, kanal tedavisi, diş taşı temizliği ve diş eti tedavileri gibi genel diş hekimliği uygulamalarını yürütüyor.",
+        "Sorunları büyümeden yakalamak için düzenli kontrolleri ve evde doğru ağız bakımını önemsiyor; hastalarına fırçalama ve ara yüz temizliği konusunda yol gösteriyor.",
+        "Tedavi seçeneklerini anlaşılır biçimde anlatmayı ve süreci hastasıyla birlikte planlamayı önemsiyor."
+      ],
+      "process": [
+        [
+          "Tanışma ve şikayet",
+          "Şikayetinizi ve sağlık geçmişinizi dinler."
+        ],
+        [
+          "Muayene ve röntgen",
+          "Dişleri ve diş etlerini muayene eder, gerekirse röntgen çeker."
+        ],
+        [
+          "Tedavi planı",
+          "Gereken tedavileri ve sırasını sizinle konuşur."
+        ],
+        [
+          "Tedavi ve kontrol",
+          "Tedaviyi uygular, düzenli kontrol randevularını planlar."
+        ]
+      ],
+      "treatments": [
+        "dolgu-tedavisi",
+        "kanal-tedavisi",
+        "dis-tasi-temizligi",
+        "dis-eti-tedavisi",
+        "dis-beyazlatma",
+        "bruksizm-tedavisi"
+      ],
+      "articleCats": [
+        "genel",
+        "dis-eti",
+        "koruyucu"
+      ],
+      "ig": {
+        "sc": "DTvSRSwDFnW",
+        "date": "2026-01-20",
+        "caption": "Hasta kabul sürecimiz başladı"
+      }
     },
     {
       "slug": "mustafa-uzun",
@@ -81,7 +188,55 @@
       "bio": [
         "Uzm. Dt. Mustafa Uzun, Dentessa Dental Klinik'te ortodonti uzmanı olarak hasta kabul ediyor.",
         "Çapraşık dişler ve kapanış bozuklukları için tel ya da şeffaf plakla yürütülen ortodontik tedavileri planlıyor ve takip ediyor."
-      ]
+      ],
+      "facts": [
+        [
+          "Uzmanlık",
+          "Ortodonti"
+        ],
+        [
+          "Hasta kabulü",
+          "Şubat 2026'dan bu yana"
+        ],
+        [
+          "Randevu",
+          "0539 113 00 01"
+        ]
+      ],
+      "about": [
+        "Uzm. Dt. Mustafa Uzun, Dentessa Dental Klinik'te Şubat 2026'dan bu yana ortodonti uzmanı olarak hasta kabul ediyor. Ortodonti, diş hekimliği eğitiminin ardından alınan uzmanlık eğitimiyle yürütülen bir alandır.",
+        "Çapraşık dişler, diş araları, öne ya da geriye kapanış gibi sorunlarda tel veya şeffaf plakla yürütülen tedavileri planlıyor ve takip ediyor. Çocuk, genç ve yetişkin hastaların tedavilerini üstleniyor.",
+        "Tedavinin ne kadar süreceğini, hangi aparatın uygun olduğunu ve tedavi sonrası pekiştirme döneminde neler yapılacağını hastalarıyla baştan konuşuyor."
+      ],
+      "process": [
+        [
+          "Ortodontik muayene",
+          "Dişleri, kapanışı ve yüz profilini değerlendirir."
+        ],
+        [
+          "Kayıtlar",
+          "Gerekli röntgenleri, fotoğrafları ve ölçüleri alır."
+        ],
+        [
+          "Tedavi planı",
+          "Tel ya da şeffaf plak seçeneklerini ve tahmini süreyi anlatır."
+        ],
+        [
+          "Tedavi ve pekiştirme",
+          "Düzenli kontrollerle tedaviyi yürütür, sonrasında pekiştirme aparatını planlar."
+        ]
+      ],
+      "treatments": [
+        "ortodonti"
+      ],
+      "articleCats": [
+        "ortodonti"
+      ],
+      "ig": {
+        "sc": "DUd4Re0DK8a",
+        "date": "2026-02-07",
+        "caption": "Ortodonti uzmanımız hasta kabulüne başladı"
+      }
     }
   ],
   "faq": [

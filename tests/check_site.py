@@ -19,7 +19,9 @@ PHONE_TEL = "tel:+905391130001"
 # Footer credit: App Skies is named as the site's maker, no "iş birliği" wording.
 CREDIT = 'Web tasarım ve geliştirme: <a href="https://appskies.com/" rel="noopener">App Skies</a>'
 # Health-advertising guardrails: words that must never appear in visible copy.
-FORBIDDEN = [r"\ben iyi\b", r"garanti", r"indirim", r"kampanya", r"invisalign", r"\b\d+\s?(tl|₺|€|\$|stg|gbp)\b", r"%\s?\d+", r"önce\s*/\s*sonra"]
+FORBIDDEN = [r"\ben iyi\b", r"garanti", r"indirim", r"kampanya", r"invisalign", r"\b\d+\s?(tl|₺|€|\$|stg|gbp)\b", r"%\s?\d+", r"önce\s*/\s*sonra",
+             # Owner sales decision: show the Google 5,0 rating without a review count while the count is small.
+             r"\b\d+\s+(hasta\s+)?yorum"]
 
 
 class PageParser(HTMLParser):

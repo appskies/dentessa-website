@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
 SITE = json.load(open(os.path.join(CONTENT, "site.json"), encoding="utf-8"))
 DOMAIN = SITE["domain"]
-VERSION = "20261221"  # bump to bust CSS/JS caches after a redesign
+VERSION = "20261221b"  # bump to bust CSS/JS caches after a redesign
 TODAY = date.today().isoformat()
 
 # --------------------------------------------------------------------------
@@ -308,7 +308,7 @@ def consult_form(compact=False, heading="Ücretsiz ön bilgi alın"):
     side = "" if compact else f"""<aside class="consult-side">
       <div class="rating">{ICON['star']*5}</div>
       <p class="consult-side-big">{SITE['rating']['value']}</p>
-      <p>Google'da {SITE['rating']['count']} hasta yorumu</p>
+      <p>Hastalarımızın Google'da verdiği puan</p>
       <a class="btn btn-sm btn-glass" href="{SITE['maps']}" rel="noopener">Yorumları görün</a>
       <ul class="consult-hours">{''.join('<li><span>%s</span><span>%s</span></li>' % (d, h) for d, h in SITE['hours'])}</ul>
     </aside>"""
@@ -413,7 +413,7 @@ def page_home():
     hero = f"""<section class="hero">
   <div class="hero-stars" aria-hidden="true"></div>
   <div class="container hero-inner">
-    <p class="hero-kicker">{ICON['star']}Google'da {s['rating']['value']} puan, {s['rating']['count']} yorum</p>
+    <p class="hero-kicker">{ICON['star']}Google'da {s['rating']['value']} puan, hastalarımızın onayıyla</p>
     <h1>Girne'de diş sağlığı, estetik ve gülüş tasarımı</h1>
     <p class="hero-lead">Estetik, cerrahi ve ortodonti tedavileri tek klinikte. Her tedavi ayrıntılı bir muayeneyle başlar ve size özel bir planla ilerler.</p>
     <div class="btn-row center"><a class="btn btn-blue" href="{wa_link()}" rel="noopener">{ICON['wa']}WhatsApp'tan yazın</a><a class="btn btn-glass" href="tel:{s['phoneTel']}">{ICON['phone']}{s['phoneDisplay']}</a></div>
@@ -432,7 +432,7 @@ def page_home():
       <div class="std-card">
         <div class="rating">{ICON['star']*5}</div>
         <p class="std-big">{s['rating']['value']}</p>
-        <p class="std-sub">Google'da {s['rating']['count']} hasta yorumu</p>
+        <p class="std-sub">Hastalarımızın Google'da verdiği puan</p>
         <a class="btn btn-sm btn-glass" href="{s['maps']}" rel="noopener">Yorumları okuyun</a>
       </div>
       <div class="std-main">
@@ -689,27 +689,67 @@ def page_doctors():
           + f'<section class="section"><div class="container">{consult_form()}</div></section>' + "</main>" + footer())
 
 
+def cv_block(d):
+    """CV sections (education, experience, languages, certificates, publications).
+    Each list renders only when the clinic has supplied it in site.json, so nothing is ever guessed."""
+    sections = [("education", "Eğitim"), ("experience", "Deneyim"), ("certificates", "Kurslar ve sertifikalar"),
+                ("memberships", "Üyelikler"), ("languages", "Konuştuğu diller"), ("publications", "Bilimsel yayınlar")]
+    out = ""
+    for key, title in sections:
+        items = d.get(key) or []
+        if items:
+            out += f'<div class="cv-sec"><h3>{title}</h3><ul class="cv-list">' + "".join(f"<li>{rich(x)}</li>" for x in items) + "</ul></div>"
+    return f'<div class="cv">{out}</div>' if out else ""
+
+
 def page_doctor(d):
     path = "/hekimlerimiz/%s/" % d["slug"]
     crumbs = [("Ana sayfa", "/"), ("Hekimlerimiz", "/hekimlerimiz/"), (d["name"], path)]
+    first = d["name"].split()[-2] if len(d["name"].split()) > 2 else d["name"]
     areas = "".join(f'<li>{ICON["check"]}{e(x)}</li>' for x in d["areas"])
-    bio = "".join("<p>%s</p>" % e(p) for p in d["bio"])
+    bio = "".join("<p>%s</p>" % rich(p) for p in d["bio"])
+    facts = "".join(f'<li><span class="info-label">{e(k)}</span><span>{e(v)}</span></li>' for k, v in d.get("facts", []))
+    treats = [TREATS[s] for s in d.get("treatments", []) if s in TREATS]
+    arts = [a for a in ARTICLES if a["category"] in d.get("articleCats", [])][:4]
     others = "".join(doctor_card(x) for x in DOCTORS if x["slug"] != d["slug"])
+    ig = d.get("ig")
+    ig_html = ""
+    if ig:
+        ig_html = f"""<a class="doc-ig" href="https://www.instagram.com/p/{ig['sc']}/" rel="noopener">{img('/assets/img/ig/%s-s.webp' % ig['sc'], ig['caption'], 600, 750)}<span><span class="ig-src">Instagram, {tr_date(ig['date'])}</span><span class="ig-title">{e(ig['caption'])}</span></span></a>"""
+    faq = [(f"{d['name']} ile nasıl randevu alabilirim?", f"0539 113 00 01 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz. Mesajınızda {d['name']} ile görüşmek istediğinizi belirtmeniz yeterli."),
+           ("İlk muayenede neler yapılır?", "Ağız içi muayene yapılır, gerekirse röntgen çekilir. Bulgular ve tedavi seçenekleri sizinle konuşulur, karar birlikte verilir."),
+           ("Muayeneye gelmeden önce bir hazırlık gerekir mi?", "Özel bir hazırlık gerekmez. Kullandığınız ilaçları, varsa önceki röntgen ve tedavi raporlarınızı yanınızda getirmeniz değerlendirmeyi kolaylaştırır.")]
     body = f"""<section class="section section-tight"><div class="container">
   <div class="profile">
     <div class="profile-img">{img('/assets/img/hekim/%s.webp' % d['slug'], d['name'], 640, 800, lazy=False)}</div>
     <div class="profile-text"><span class="tag">{e(d['role'])}</span><h2>{e(d['name'])}</h2>{bio}
       <ul class="areas">{areas}</ul>
+      <ul class="doc-facts">{facts}</ul>
       <div class="btn-row"><a class="btn btn-blue" href="{wa_link('Merhaba, ' + d['name'] + ' ile randevu almak istiyorum.')}" rel="noopener">{ICON['wa']}Randevu için yazın</a><a class="btn btn-line" href="tel:{SITE['phoneTel']}">{ICON['phone']}{SITE['phoneDisplay']}</a></div>
     </div>
   </div>
 </div></section>
-<section class="section"><div class="container"><div class="section-head"><h2>Diğer hekimlerimiz</h2></div><div class="doc-grid doc-grid-2">{others}</div></div></section>
-<section class="section"><div class="container">{consult_form()}</div></section>"""
-    ld = [breadcrumb_ld(crumbs), {"@context": "https://schema.org", "@type": "Person", "name": d["name"], "jobTitle": d["role"],
-          "image": DOMAIN + "/assets/img/hekim/%s.webp" % d["slug"], "worksFor": {"@id": DOMAIN + "/#klinik"}, "url": DOMAIN + path}]
-    write(path, head("%s | %s" % (d["name"], d["role"]), "%s, Girne'deki Dentessa Dental Klinik'te %s olarak hasta kabul ediyor. Randevu için arayın ya da WhatsApp'tan yazın." % (d["name"], d["role"].lower()), path,
-                     image="/assets/img/hekim/%s.webp" % d["slug"], ld=ld) + header("/hekimlerimiz/") + '<main id="main">' + band(d["name"], crumbs) + body + "</main>" + footer())
+<section class="section section-tight"><div class="container layout-2 doc-detail">
+  <div class="prose prose-plain">
+    <h2>Hakkında</h2>{''.join('<p>%s</p>' % rich(p) for p in d.get('about', []))}
+    {cv_block(d)}
+    <h2>Muayene nasıl ilerler?</h2>
+    <ol class="steps">{''.join(f'<li><span class="step-num">{i+1}</span><div><p class="step-title">{e(t)}</p><p>{e(x)}</p></div></li>' for i, (t, x) in enumerate(d.get('process', [])))}</ol>
+  </div>
+  <aside class="doc-side">{ig_html}{consult_form(compact=True, heading=d['name'] + ' ile görüşün')}</aside>
+</div></section>
+{'<section class="section"><div class="container"><div class="section-head"><h2>Çalıştığı tedaviler</h2><p>Tedavilerin nasıl ilerlediğini ayrıntılı sayfalarında okuyabilirsiniz.</p></div><div class="treat-grid">' + ''.join(treat_card(t) for t in treats) + '</div></div></section>' if len(treats) > 1 else ''}
+{'<section class="section"><div class="container"><div class="section-head"><h2>İlgili yazılar</h2></div><div class="post-grid post-grid-3 post-grid-4">' + ''.join(article_card(a) for a in arts) + '</div></div></section>' if arts else ''}
+{faq_block(faq, title='Sıkça sorulan sorular', sub='Randevu ve muayene hakkında.', search=False)}
+<section class="section"><div class="container"><div class="section-head"><h2>Diğer hekimlerimiz</h2></div><div class="doc-grid doc-grid-2">{others}</div></div></section>"""
+    person = {"@context": "https://schema.org", "@type": "Person", "name": d["name"], "jobTitle": d["role"],
+              "image": DOMAIN + "/assets/img/hekim/%s.webp" % d["slug"], "worksFor": {"@id": DOMAIN + "/#klinik"}, "url": DOMAIN + path,
+              "knowsAbout": d["areas"]}
+    if d.get("knowsLanguage"):
+        person["knowsLanguage"] = d["knowsLanguage"]
+    ld = [breadcrumb_ld(crumbs), person]
+    write(path, head("%s | %s" % (d["name"], d["role"]), "%s, Girne'deki Dentessa Dental Klinik'te %s olarak hasta kabul ediyor. Çalıştığı alanlar, muayene süreci ve randevu bilgisi." % (d["name"], d["role"].lower()), path,
+                     image="/assets/img/hekim/%s.webp" % d["slug"], ld=ld) + header("/hekimlerimiz/") + '<main id="main">' + band(d["name"], crumbs, d["role"] + ", Dentessa Dental Klinik") + body + "</main>" + footer())
 
 
 def map_block():
@@ -731,7 +771,7 @@ def page_clinic():
   <div class="clinic">
     <div class="gal" data-gallery><div class="gal-main">{main}<button class="icon-btn gal-prev" data-gal-prev aria-label="Önceki fotoğraf">{ICON['prev']}</button><button class="icon-btn gal-next" data-gal-next aria-label="Sonraki fotoğraf">{ICON['next']}</button></div><div class="gal-thumbs">{thumbs}</div></div>
     <div class="clinic-info"><span class="tag">Girne, Kuzey Kıbrıs</span><h2>Dentessa Dental Klinik</h2>
-      <ul class="info-list"><li>{ICON['pin']}<span>{e(SITE['address']['street'])}<br>Girne, Kuzey Kıbrıs</span></li><li>{ICON['phone']}<a href="tel:{SITE['phoneTel']}">{SITE['phoneDisplay']}</a></li><li>{ICON['star']}<span>Google'da {SITE['rating']['value']} puan, {SITE['rating']['count']} yorum</span></li></ul>
+      <ul class="info-list"><li>{ICON['pin']}<span>{e(SITE['address']['street'])}<br>Girne, Kuzey Kıbrıs</span></li><li>{ICON['phone']}<a href="tel:{SITE['phoneTel']}">{SITE['phoneDisplay']}</a></li><li>{ICON['star']}<span>Google'da {SITE['rating']['value']} puan, hastalarımızın onayıyla</span></li></ul>
       <p class="info-title">Çalışma saatleri</p><ul class="hours">{hours}</ul>
       <div class="btn-row"><a class="btn btn-blue" href="{wa_link()}" rel="noopener">{ICON['wa']}WhatsApp</a><a class="btn btn-line" href="{SITE['maps']}" rel="noopener">{ICON['pin']}Yol tarifi</a></div>
     </div>
