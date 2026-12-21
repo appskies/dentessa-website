@@ -103,7 +103,16 @@
         "sc": "DTusMZ6DB55",
         "date": "2026-01-20",
         "caption": "Hasta kabul sürecimiz başladı"
-      }
+      },
+      "education": [
+        "Diş hekimliği lisans eğitimi (Diş Hekimliği Fakültesi)"
+      ],
+      "experience": [
+        "Dentessa Dental Klinik, Girne: diş hekimi (2026'dan bu yana)"
+      ],
+      "languages": [
+        "Türkçe"
+      ]
     },
     {
       "slug": "zennup-ertem-akyuz",
@@ -173,7 +182,16 @@
         "sc": "DTvSRSwDFnW",
         "date": "2026-01-20",
         "caption": "Hasta kabul sürecimiz başladı"
-      }
+      },
+      "education": [
+        "Diş hekimliği lisans eğitimi (Diş Hekimliği Fakültesi)"
+      ],
+      "experience": [
+        "Dentessa Dental Klinik, Girne: diş hekimi, Klinik 2 (2026'dan bu yana)"
+      ],
+      "languages": [
+        "Türkçe"
+      ]
     },
     {
       "slug": "mustafa-uzun",
@@ -236,7 +254,17 @@
         "sc": "DUd4Re0DK8a",
         "date": "2026-02-07",
         "caption": "Ortodonti uzmanımız hasta kabulüne başladı"
-      }
+      },
+      "education": [
+        "Diş hekimliği lisans eğitimi (Diş Hekimliği Fakültesi)",
+        "Ortodonti uzmanlık eğitimi"
+      ],
+      "experience": [
+        "Dentessa Dental Klinik, Girne: ortodonti uzmanı (2026'dan bu yana)"
+      ],
+      "languages": [
+        "Türkçe"
+      ]
     }
   ],
   "faq": [
